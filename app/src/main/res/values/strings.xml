@@ -1,0 +1,248 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DOMoJo</string>
+
+    <!-- General -->
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="back_button_desc">Navigate back</string>
+
+    <!-- Bottom Navbar -->
+    <string name="nav_home">Home</string>
+    <string name="nav_challenges">Challenges</string>
+    <string name="nav_profile">Profile</string>
+
+    <!--    Home    -->
+    <string name="home_title">My Challenges</string>
+
+    <!-- Landing Page -->
+    <string name="carousel_heading_1">Discover New Challenges</string>
+    <string name="carousel_description_1">Join exciting challenges across various categories and grow your streak every day!</string>
+
+    <string name="carousel_heading_2">Connect with Communities</string>
+    <string name="carousel_description_2">Share your progress with friends and be a part of a community that conquers goals together.</string>
+
+    <string name="carousel_heading_3">Track Your Progress</string>
+    <string name="carousel_description_3">Monitor your streaks, earn cosmetic badges, and celebrate your success.</string>
+    <string name="app_welcome_message">Welcome to DOMoJo, your personal streak app!</string>
+    <string name="get_started">Get Started</string>
+    <string name="app_logo_desc">App Logo</string>
+
+    <!-- Login -->
+    <string name="login">Login</string>
+    <string name="login_title">Welcome Back!</string>
+    <string name="login_email">Email</string>
+    <string name="login_password">Password</string>
+    <string name="login_button">Sign In</string>
+    <string name="login_link">Don’t have an account? Sign Up!</string>
+
+    <!-- Register -->
+    <string name="register">Register</string>
+    <string name="register_title">Register Account!</string>
+    <string name="register_avatar">Profile Picture</string>
+    <string name="register_username">Username</string>
+    <string name="register_email">Email</string>
+    <string name="register_password">Password</string>
+    <string name="register_confirm_password">Confirm Password</string>
+    <string name="register_button">Sign Up</string>
+    <string name="register_terms">I agree with terms and conditions</string>
+    <string name="register_link">Already have an account? Sign In!</string>
+
+    <!-- Create Challenge -->
+    <string name="create_challenge_page_title">Create New Challenge</string>
+    <string name="create_challenge_title">Title</string>
+    <string name="create_challenge_category">Category</string>
+    <string name="create_challenge_description">Description</string>
+    <string name="create_challenge_icon">Icon</string>
+    <string name="create_challenge_banner">Banner</string>
+    <string name="create_challenge_button">Create Challenge</string>
+    <string name="choose_file">Choose File</string>
+
+    <!-- Challenges Feed -->
+    <string name="challenges_feed_title">Challenges</string>
+    <string name="search_hint">Search...</string>
+    <string name="search_icon_desc">Search icon</string>
+    <string name="sort_button_desc">Sort/Filter button</string>
+    <string name="add_challenge_fab_desc">Add new challenge</string>
+
+    <!-- Challenge Detail -->
+    <string name="challenge_icon_placeholder">Challenge icon</string>
+    <string name="default_challenge_title">Challenge Name</string>
+    <string name="default_challenge_description">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</string>
+    <string name="join_challenge_button">Join</string>
+    <string name="fire_icon_desc">Fire icon for streak</string>
+    <string name="streak_info_placeholder">5</string>
+    <string name="longest_streak_leaderboard">Longest Streak: %1$d</string>
+    <string name="make_post_button">Create Post</string>
+    <string name="top_user">Top Users</string>
+    <string name="progress">Your Progress</string>
+    <string name="your_current_streak">%1$d</string>
+    <string name="your_longest_streak">Your longest streak: %1$d</string>
+    <string name="post_activity_button">Post Today\'s Activity</string>
+    <string name="badges">Badges</string>
+
+    <!-- Posts -->
+    <string name="user_avatar_desc">User Avatar</string>
+    <string name="username_placeholder">Username</string>
+    <string name="post_time_placeholder">20 minutes ago</string>
+    <string name="post_content_placeholder">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</string>
+    <string name="post_image_desc">Post Image</string>
+    <string name="streak_awarded_desc">Streak Awarded</string>
+    <string name="like_post_desc">Like Post</string>
+    <string name="dislike_post_desc">Dislike Post</string>
+    <string name="view_comments_desc">View Comments</string>
+    <string name="like_count_placeholder">123</string>
+    <string name="dislike_count_placeholder">5</string>
+    <string name="comment_count_placeholder">20</string>
+    <string name="see_all_comments">See all comments</string>
+    <string name="my_post">My Post</string>
+    <string name="no_posts_today">You haven’t created any posts today!</string>
+    <string name="other_user_posts">Other users posts</string>
+    <string name="no_challenge_posts">There are no posts for this challenge yet.</string>
+
+    <!-- Comments -->
+    <string name="all_comments_title">All Comments</string>
+    <string name="add_comment_hint">Add a comment...</string>
+    <string name="submit_comment">Submit</string>
+    <string name="no_comments_message">No comments yet. Be the first to comment!</string>
+
+    <!-- Common UI -->
+    <string name="error_text">Error</string>
+    <string name="loading">Loading...</string>
+    <string name="retry">Retry</string>
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+    <string name="edit">Edit</string>
+    <string name="back">Back</string>
+    <string name="close">Close</string>
+    <string name="ok">OK</string>
+    <string name="submit">Submit</string>
+    <string name="post">Post</string>
+    <string name="select_image">Select Image</string>
+
+    <!-- Empty States -->
+    <string name="no_challenges_message">No challenges available</string>
+    <string name="no_posts_message">No posts yet</string>
+    <string name="no_leaderboard_message">No members yet</string>
+    <string name="no_leaderboard_text">No leaderboard data available</string>
+
+    <!-- Tabs -->
+    <string name="tab_posts">Posts</string>
+    <string name="tab_leaderboard">Leaderboard</string>
+
+    <!-- Navigation -->
+    <string name="challenge_details">Challenge Details</string>
+
+    <!-- Dialogs -->
+    <string name="dialog_title_post">Create Post</string>
+    <string name="dialog_title_comment">Add Comment</string>
+    <string name="post_content_hint">What\'s on your mind?</string>
+    <string name="comment_content_hint">Write a comment...</string>
+
+    <!-- Error Messages -->
+    <string name="validation_error">Error</string>
+    <string name="required_field">This field is required</string>
+    <string name="invalid_input">Invalid input</string>
+
+    <!-- Profile (Others) -->
+    <string name="ongoing_challenges_title">Ongoing Challenges</string>
+    <string name="user_has_no_challenges">This user has no active challenges.</string>
+
+    <!-- Profile -->
+    <string name="profile_title">Profile</string>
+    <string name="profile_button_edit">Edit Profile</string>
+    <string name="profile_picture_placeholder">Profile Picture</string>
+    <string name="edit_profile_title">Edit Profile</string>
+    <string name="change_avatar">Change avatar</string>
+    <string name="your_information">Your Information</string>
+    <string name="username">Username</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="save_changes">Save Changes</string>
+    <string name="username_error">Please enter a valid username</string>
+    <string name="email_error">Please enter a valid email</string>
+    <string name="password_error">Password must be at least 6 characters</string>
+    <string name="confirm_password_error">Passwords do not match</string>
+
+    <!-- Settings -->
+    <string name="setting_title_main">Settings</string>
+    <string name="setting_description_main">Configure notification, theme, and language settings.</string>
+
+    <string name="setting_title_change_badge">Change Badge</string>
+    <string name="setting_description_change_badge">Choose your preferred profile badge!</string>
+    <string name="preview_subheading">Preview</string>
+    <string name="select_badge_subheading">Select New Badge</string>
+    <string name="badge_image_desc">Badge image</string>
+    <string name="badge_bronze_name">Bronze Badge</string>
+    <string name="badge_silver_name">Silver Badge</string>
+    <string name="badge_gold_name">Gold Badge</string>
+    <string name="badge_diamond_name">Diamond Badge</string>
+    <string name="badge_purple_name">Purple Badge</string>
+    <string name="badge_bronze_desc">A mark of your early dedication. Earned after maintaining a 10-day streak.</string>
+    <string name="badge_silver_desc">Proof of your growing commitment. Earned after maintaining a 30-day streak.</string>
+    <string name="badge_gold_desc">A symbol of true perseverance. Earned after maintaining a 50-day streak.</string>
+    <string name="badge_diamond_desc">The jewel of consistent effort. Earned after maintaining a 100-day streak.</string>
+    <string name="badge_purple_desc">The crown of unwavering dedication. Earned after maintaining a 365-day streak.</string>
+    <string name="badge_toast_success">Badge updated successfully</string>
+    <string name="badge_locked">Locked</string>
+
+    <string name="notifications_subheading">Notifications</string>
+    <string name="enable_notifications">Enable Notifications</string>
+    <string name="notification_permission_title">Notification Permission Needed</string>
+    <string name="notification_permission_message">To receive notifications, please allow the notification permission.</string>
+
+    <string name="daily_reminder_time">Daily reminder time</string>
+    <string name="set_time">Set Time</string>
+    <string name="daily_reminder_title">Streak Reminder</string>
+    <string name="daily_reminder_message">It\'s time to continue your streaks for today!</string>
+
+    <string name="continue_text">Continue</string>
+    <string name="cancel">Cancel</string>
+
+    <string name="theme_subheading">Theme</string>
+    <string name="dark_mode">Dark Mode</string>
+
+    <string name="language_subheading">Language</string>
+    <string name="choose_language">Choose Language</string>
+    <string name="save_settings">Save Settings</string>
+
+    <string name="restart_required">Restart Required</string>
+    <string name="restart_app_to_apply_changes">Please restart the app to apply language changes</string>
+    <string name="restart_now">Restart Now</string>
+    <string name="later">Later</string>
+
+    <string name="language_automatic">Automatic</string>
+    <string name="language_indonesian">Bahasa Indonesia</string>
+    <string name="language_english">English</string>
+
+    <string-array name="language_options">
+        <item>Automatic</item>
+        <item>Bahasa Indonesia</item>
+        <item>English</item>
+    </string-array>
+
+    <string name="setting_title_about_us">About Us</string>
+    <string name="setting_description_about_us">Detailed information about DOMoJo.</string>
+    <string name="about_us_heading">About Us</string>
+    <string name="logo_desc">DOMoJo Logo</string>
+    <string name="app_description">DOMoJo, created by MJ DO, is a streak challenge app where you can join challenges, track streaks, and compete on real-time leaderboards. Stay motivated through real-time reminders. Do more, DOMoJo.</string>
+    <string name="contact_subheading">Contact DOMoJo</string>
+    <string name="support_email">support@domojo.app</string>
+    <string name="support_phone">+62-803-2637-1838</string>
+    <string name="location_subheading">DOMoJo\'s Location</string>
+    <string name="map_desc">Map showing DOMoJo\'s location</string>
+    <string name="domojo_address">Jl. Jalur Sutera Bar. No.Kavling 17, Panunggangan Timur, Kecamatan Pinang, Kota Tangerang, Banten</string>
+
+    <string name="setting_title_logout">Log out</string>
+    <string name="setting_description_logout">Log out of your account.</string>
+    <string name="logout_confirmation_title">Logout</string>
+    <string name="logout_confirmation_message">Are you sure you want to logout?</string>
+
+    <string name="setting_title_delete_account">Delete Account</string>
+    <string name="setting_description_delete_account">Permanently delete your account.</string>
+    <string name="delete_account_confirmation_title">Delete Account</string>
+    <string name="delete_account_confirmation_message">Are you sure you want to delete your account? This action cannot be undone.</string>
+    <string name="account_deleted_successfully">Account deleted successfully</string>
+
+</resources>

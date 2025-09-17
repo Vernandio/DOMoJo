@@ -1,0 +1,19 @@
+<resources>
+    <style name="Base.Theme.DOMoJo" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/color5</item>
+        <item name="colorPrimaryContainer">@color/color1</item>
+        <item name="colorSecondary">@color/color2</item>
+        <item name="colorSecondaryContainer">@color/color3</item>
+        <item name="colorSurface">@color/white</item>
+        <item name="colorSurfaceVariant">@color/color3</item>
+        <item name="colorTertiary">@color/color4</item>
+
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorOnSecondary">@color/black</item>
+        <item name="colorOnSurface">@color/black</item>
+
+        <item name="android:statusBarColor">@color/black</item>
+    </style>
+
+    <style name="Theme.DOMoJo" parent="Base.Theme.DOMoJo" />
+</resources>
